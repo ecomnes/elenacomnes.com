@@ -37,7 +37,7 @@
     "mine.css": "^11.1.0",
     "neostandard": "^0.14.0",
     "npm-run-all2": "^9.0.0",
-    "@domstack/static": "12.4.0",
+    "@domstack/static": "12.6.0",
     "@playwright/test": "^1.65.1"
   },
   "dependencies": {
